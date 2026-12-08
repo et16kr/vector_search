@@ -1,2 +1,4 @@
 /vector_search
 /build_index
+/rust/target/
+/build/rust-sample/
